@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="Divyansh Malyan builds full-stack web applications, sports streaming interfaces, and live cricket graphics. Explore his experience, projects, and résumé.">
+  <title>Divyansh Malyan — Full Stack Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="portfolio.js"></script>
+  <script defer src="ripples.js"></script>
+</head>
+<body>
+  <div id="intro" role="dialog" aria-modal="true" aria-label="Portfolio introduction" hidden>
+    <div class="intro-inner">
+      <div class="win">
+        <div class="bar"><i></i><i></i><i></i><span>divyansh — zsh — 80×24</span></div>
+        <pre id="term" aria-hidden="true"><span class="pr">guest@portfolio</span> ~ % whoami
+<span id="terminal-output"></span><span class="cur"></span></pre>
+      </div>
+      <div id="hint">Press Enter to open the portfolio <button class="glass" id="go" type="button">Enter ↵</button></div>
+    </div>
+  </div>
+  <div id="site">
+    <a class="skip" href="#top">Skip to content</a>
+    <div id="gel" aria-hidden="true"><canvas id="gc"></canvas></div>
+    <nav class="glass" aria-label="Sections">
+      <a href="#top">Home</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+    </nav>
+    <main class="wrap" id="top" tabindex="-1">
+      <header class="hero">
+        <h1><span class="nm">Divyansh Malyan</span><span class="tg">Full stack engineer</span></h1>
+        <p class="sub">I build web applications for live sports, from video playback that picks up where you left off to cricket graphics used in 250+ match broadcasts.</p>
+        <div class="spot glass" id="spot" hidden>
+          <form class="sin" id="question-form" role="search" aria-label="Ask about Divyansh">
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10.5" cy="10.5" r="7"/><path d="m20 20-4.5-4.5"/></svg>
+            <input id="ask" autocomplete="off" placeholder="Ask about Divyansh" aria-label="Ask about Divyansh's work, skills, or education" maxlength="500">
+            <kbd aria-hidden="true">/</kbd>
+            <button class="send" type="submit" aria-label="Send question">↵</button>
+          </form>
+          <div class="thread" id="thread" role="log" aria-label="Portfolio assistant conversation" aria-live="polite" hidden></div>
+          <div class="chips" id="chips">
+            <button class="chip" type="button" data-q="What does he do?">What does he do?</button>
+            <button class="chip" type="button" data-q="Show his projects">Show projects</button>
+            <button class="chip" type="button" data-q="What is his tech stack?">Tech stack</button>
+            <button class="chip" type="button" data-q="How can I contact him?">Contact</button>
+          </div>
+        </div>
+        <div class="cta">
+          <a class="glass" href="#projects">View projects</a>
+          <a class="glass" href="assets/DivyanshMalyan.pdf" download>Download résumé</a>
+        </div>
+      </header>
+
+      <section id="experience">
+        <h2>Experience</h2>
+        <article class="job"><p class="date">Sep – Nov 2026</p><div>
+          <h3>Full Stack Intern <span>· Tech At Play</span></h3>
+          <p>Built eight responsive screens for a sports streaming platform, covering live matches, replays, highlights, profiles, and subscriptions. Integrated HLS playback, saved playback positions, and JWT-protected routes.</p>
+          <p>Created eight custom cricket visualizations with React, CSS, and SVG. Live charts and player flashcards ran in more than 250 match broadcasts.</p>
+          <p>Built the academy dashboard for managing players, coaches, and teams, alongside interfaces for creating streams and managing matches.</p>
+          <div class="tags"><span>React</span><span>HLS</span><span>SVG</span><span>REST APIs</span></div>
+        </div></article>
+        <article class="job"><p class="date">May 2024 – Apr 2025</p><div>
+          <h3>Frontend Developer <span>· IEEE Student Branch</span></h3>
+          <p>Developed responsive, interactive website components with HTML, CSS, and JavaScript.</p>
+        </div></article>
+        <article class="job"><p class="date">Aug – Nov 2024</p><div>
+          <h3>Technical Team <span>· Youthopia Techno-Cultural Fest</span></h3>
+          <p>Built event registration interfaces and reusable React components for the university’s annual festival.</p>
+        </div></article>
+      </section>
+
+      <section id="projects">
+        <h2>Projects</h2>
+        <div class="grid">
+          <article class="pj">
+            <p class="date">Apr – Jun 2026</p>
+            <h3>Hustler Job Platform</h3>
+            <p>A recruitment platform where employers post jobs and track applicants, and candidates upload résumés. More than 20 REST endpoints support search, filtering, and role-based access across 11 database tables.</p>
+            <div class="tags"><span>React</span><span>Express</span><span>PostgreSQL</span><span>Supabase</span></div>
+            <a class="project-link" href="https://job-platform-plum.vercel.app/">Visit Hustler</a>
+          </article>
+          <article class="pj">
+            <p class="date">Mar 2026</p>
+            <h3>Media Processing Platform</h3>
+            <p>A browser interface for compressing video, extracting MP3 audio, and generating thumbnails. A FastAPI backend processes five video formats with concurrent FFmpeg jobs and cleans up temporary files.</p>
+            <div class="tags"><span>React</span><span>FastAPI</span><span>FFmpeg</span></div>
+            <a class="project-link" href="https://media-processing-app-frontend.vercel.app/">Visit media platform</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="skills">
+        <h2>Technical skills</h2>
+        <dl class="skills">
+          <div><dt>Languages</dt><dd>JavaScript, Python, Java, C++</dd></div>
+          <div><dt>Frontend</dt><dd>React, React Hooks, HTML5, CSS3</dd></div>
+          <div><dt>Backend</dt><dd>Node.js, Express, FastAPI, REST APIs, JWT</dd></div>
+          <div><dt>Databases</dt><dd>PostgreSQL, MongoDB, SQL</dd></div>
+          <div><dt>Tools &amp; platforms</dt><dd>Git, GitHub, Docker, Linux, Postman, FFmpeg, Supabase</dd></div>
+        </dl>
+      </section>
+      <section id="education">
+        <h2>Education</h2>
+        <article class="job"><p class="date">2023 – 2027</p><div><h3>DIT University, Dehradun</h3><p>B.Tech in Computer Science and Engineering · CGPA 7.07/10</p></div></article>
+        <article class="job"><p class="date">2021 &amp; 2023</p><div><h3>Kendriya Vidyalaya, Rishikesh</h3><p>Class XII in 2023 and Class X in 2021.</p></div></article>
+      </section>
+      <section id="contact">
+        <h2>Let’s talk</h2>
+        <a class="email" href="mailto:divyanshmalyan03@gmail.com">divyanshmalyan03@gmail.com</a>
+        <div class="links">
+          <a class="glass" href="https://github.com/Divyansh-Malyan">GitHub</a>
+          <a class="glass" href="https://linkedin.com/in/divyanshmalyan">LinkedIn</a>
+          <a class="glass" href="tel:+919027447205">+91 90274 47205</a>
+        </div>
+      </section>
+    </main>
+    <footer>© 2026 Divyansh Malyan</footer>
+  </div>
+</body>
+</html>
